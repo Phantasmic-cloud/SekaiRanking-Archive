@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1782647999000,
+  "event_id": 208,
+  "event_type": "marathon",
+  "generated_at": "2026-12-02T05:46:24Z",
+  "has_eval": false,
+  "history_bytes": 607147,
+  "history_sha256": "b799fab9ddc032195384f3d4342848109671a0ab1413fce93302e21f78b46c99",
+  "name": "Phantom maze monster",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "jp",
+  "rows": 73173,
+  "start_at": 1781935200000
+}

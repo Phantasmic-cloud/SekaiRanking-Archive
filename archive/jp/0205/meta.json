@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1780052399000,
+  "event_id": 205,
+  "event_type": "world_bloom",
+  "generated_at": "2026-12-02T05:46:22Z",
+  "has_eval": false,
+  "history_bytes": 785075,
+  "history_sha256": "95c2968729099027582081a86d1e3b16f84610ad7e9fc658e4b84403738dd7e7",
+  "name": "Great Yell for Dreamers！",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "jp",
+  "rows": 97073,
+  "start_at": 1779015600000
+}

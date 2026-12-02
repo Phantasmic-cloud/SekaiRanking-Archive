@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1785322799000,
+  "event_id": 211,
+  "event_type": "world_bloom",
+  "generated_at": "2026-12-02T05:46:27Z",
+  "has_eval": false,
+  "history_bytes": 767994,
+  "history_sha256": "3f9597463c0a9192b9d78e4b4c6e0a0dcf9ca964512cbace37f91c78891924d1",
+  "name": "君の隣、君と見る明日",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "jp",
+  "rows": 91330,
+  "start_at": 1784458800000
+}

@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1780747199000,
+  "event_id": 206,
+  "event_type": "marathon",
+  "generated_at": "2026-12-02T05:46:22Z",
+  "has_eval": false,
+  "history_bytes": 381015,
+  "history_sha256": "f9d6b974cc398c290577c4b1d5696f794780cd509521e7abf1345dca495e82ee",
+  "name": "最果てへと飛ぶキミへ",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "jp",
+  "rows": 47074,
+  "start_at": 1780207200000
+}

@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1778846399000,
+  "event_id": 204,
+  "event_type": "marathon",
+  "generated_at": "2026-12-02T05:46:20Z",
+  "has_eval": false,
+  "history_bytes": 534010,
+  "history_sha256": "7cafdb7e8adf2760c11ca8c019cd1be30902ca6e7f0f59b488d0948697f58c55",
+  "name": "Stay solid, No fold",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "jp",
+  "rows": 66213,
+  "start_at": 1778220000000
+}

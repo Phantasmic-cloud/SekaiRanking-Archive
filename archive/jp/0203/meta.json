@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1778068799000,
+  "event_id": 203,
+  "event_type": "marathon",
+  "generated_at": "2026-12-02T05:46:20Z",
+  "has_eval": false,
+  "history_bytes": 396628,
+  "history_sha256": "21fd00abdfd05b05536474a33c60e1c7de588828d70b336f227c0a02d8cea579",
+  "name": "あたたかな思い出を辿って",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "jp",
+  "rows": 48954,
+  "start_at": 1777528800000
+}

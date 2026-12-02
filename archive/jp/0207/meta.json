@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1781780399000,
+  "event_id": 207,
+  "event_type": "world_bloom",
+  "generated_at": "2026-12-02T05:46:23Z",
+  "has_eval": false,
+  "history_bytes": 751737,
+  "history_sha256": "03772de84a20123bc1bc417788ab6ab105c4acf1e114fcb9890223f24315a339",
+  "name": "Into the New Light",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "jp",
+  "rows": 91694,
+  "start_at": 1780916400000
+}
