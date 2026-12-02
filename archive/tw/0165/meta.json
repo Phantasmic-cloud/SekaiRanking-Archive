@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1778158799000,
+  "event_id": 165,
+  "event_type": "marathon",
+  "generated_at": "2026-12-02T05:47:18Z",
+  "has_eval": false,
+  "history_bytes": 440077,
+  "history_sha256": "364c62c37fa43b44ebede900831e325a4625be049d3c485d6c125ec623edc00d",
+  "name": "然後，時針開始轉動",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "tw",
+  "rows": 58356,
+  "start_at": 1777532400000
+}

@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1780837199000,
+  "event_id": 169,
+  "event_type": "marathon",
+  "generated_at": "2026-12-02T05:47:21Z",
+  "has_eval": false,
+  "history_bytes": 420048,
+  "history_sha256": "d0d1974b42ae5d8594913968cdf90887bafda5cef21c395680e054cc2a357b3d",
+  "name": "Aim higher and higher!",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "tw",
+  "rows": 56065,
+  "start_at": 1780210800000
+}

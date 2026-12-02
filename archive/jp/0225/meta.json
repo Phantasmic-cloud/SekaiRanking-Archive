@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1795003199000,
+  "event_id": 225,
+  "event_type": "marathon",
+  "generated_at": "2026-12-02T05:47:16Z",
+  "has_eval": true,
+  "history_bytes": 535799,
+  "history_sha256": "5d84869c639ca77a7f54a2afb50fde5f2c8be4803e567cd13c982bf2949f64d3",
+  "name": "My Searing Light",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "jp",
+  "rows": 66587,
+  "start_at": 1794376800000
+}
