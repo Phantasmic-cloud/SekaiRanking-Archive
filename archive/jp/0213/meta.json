@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1786795199000,
+  "event_id": 213,
+  "event_type": "marathon",
+  "generated_at": "2026-12-02T05:46:50Z",
+  "has_eval": false,
+  "history_bytes": 470333,
+  "history_sha256": "7798da87b379af9fca46b286495396ec0193b647283df20cd85e1124dba52d05",
+  "name": "Leap Beyond The Limits！",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "jp",
+  "rows": 56945,
+  "start_at": 1786255200000
+}

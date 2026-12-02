@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1791633599000,
+  "event_id": 219,
+  "event_type": "marathon",
+  "generated_at": "2026-12-02T05:46:54Z",
+  "has_eval": true,
+  "history_bytes": 640468,
+  "history_sha256": "75c566f6457f6d039abb9ad9ce63406892751568181a7ed9c8ebe9d5cc24c059",
+  "name": "Side by Side, Our Ways！",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "jp",
+  "rows": 81210,
+  "start_at": 1790748000000
+}

@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1789905599000,
+  "event_id": 217,
+  "event_type": "marathon",
+  "generated_at": "2026-12-02T05:46:53Z",
+  "has_eval": true,
+  "history_bytes": 456279,
+  "history_sha256": "6adcce32a2f6fdb6377f0d70e1dc51a478c8a7d9bdb9ed63c7371d28a04e22da",
+  "name": "Drive to Dream！",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "jp",
+  "rows": 57314,
+  "start_at": 1789365600000
+}

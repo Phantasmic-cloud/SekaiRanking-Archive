@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1792929599000,
+  "event_id": 221,
+  "event_type": "marathon",
+  "generated_at": "2026-12-02T05:46:56Z",
+  "has_eval": true,
+  "history_bytes": 333782,
+  "history_sha256": "90b826ceb54d94b4a88fdbfea7bba10433ffebe93bfc52c24450e50c17d5dbff",
+  "name": "Vivid BAD SQUAD Memories",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "jp",
+  "rows": 39044,
+  "start_at": 1792562400000
+}

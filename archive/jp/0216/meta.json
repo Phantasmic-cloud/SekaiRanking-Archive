@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1789214399000,
+  "event_id": 216,
+  "event_type": "marathon",
+  "generated_at": "2026-12-02T05:46:52Z",
+  "has_eval": true,
+  "history_bytes": 472049,
+  "history_sha256": "7baa606bc3181f176377e7442cc896a29ce2ffab138ec14ddafbce0ae937fb93",
+  "name": "After the Fire",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "jp",
+  "rows": 55922,
+  "start_at": 1788674400000
+}

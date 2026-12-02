@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1787828399000,
+  "event_id": 214,
+  "event_type": "world_bloom",
+  "generated_at": "2026-12-02T05:46:51Z",
+  "has_eval": true,
+  "history_bytes": 729939,
+  "history_sha256": "4d9f3cceb3514898ee52b3d083bf62a9c632f9a9bac126620ffcdc57decabafd",
+  "name": "Again And Again Ambition！",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "jp",
+  "rows": 88808,
+  "start_at": 1786964400000
+}

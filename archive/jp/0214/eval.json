@@ -1,0 +1,41 @@
+{
+  "available": true,
+  "errors": {
+    "100": {
+      "abs_error": 3775500,
+      "actual": 202570940,
+      "predicted": 206346440,
+      "rel_error": 0.01863791519158671
+    },
+    "1000": {
+      "abs_error": 2233381,
+      "actual": 73260540,
+      "predicted": 75493921,
+      "rel_error": 0.030485456427157102
+    },
+    "10000": {
+      "abs_error": 314656,
+      "actual": 12703887,
+      "predicted": 13018543,
+      "rel_error": 0.02476848227633007
+    },
+    "500": {
+      "abs_error": 1309146,
+      "actual": 109092140,
+      "predicted": 107782994,
+      "rel_error": 0.012000369595829728
+    },
+    "5000": {
+      "abs_error": 54064,
+      "actual": 22316722,
+      "predicted": 22370786,
+      "rel_error": 0.002422578011233012
+    }
+  },
+  "event_id": 214,
+  "forecast_ts": 1787812978,
+  "max_rel_error": 0.030485456427157102,
+  "mean_rel_error": 0.017662960300427324,
+  "ranks": 5,
+  "region": "jp"
+}
