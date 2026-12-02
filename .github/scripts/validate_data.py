@@ -221,10 +221,50 @@ def validate_latest():
             error(f"latest/{region}.json 缺少 event_id")
 
 
+def validate_latest_tracks():
+    """latest 分支的实时预测轨迹（可选文件，缺失不算错误）。"""
+    for region in REGIONS:
+        result = subprocess.run(
+            ["git", "show", f"origin/latest:latest/track/{region}.jsonl.gz"],
+            capture_output=True,
+        )
+        if result.returncode != 0:
+            continue
+        try:
+            text = gzip.decompress(result.stdout).decode("utf-8")
+        except Exception as e:  # noqa: BLE001
+            error(f"latest/track/{region}.jsonl.gz 解压失败: {e}")
+            continue
+        lines = [line for line in text.splitlines() if line.strip()]
+        if not lines:
+            warning(f"latest/track/{region}.jsonl.gz 为空")
+            continue
+        last_ts = -1
+        for index, line in enumerate(lines):
+            try:
+                record = json.loads(line)
+            except Exception:  # noqa: BLE001
+                error(f"latest/track/{region}.jsonl.gz 第 {index + 1} 行不是合法 JSON")
+                break
+            for key in ("ts", "event_id", "scores"):
+                if key not in record:
+                    error(f"latest/track/{region}.jsonl.gz 第 {index + 1} 行缺少 {key}")
+                    break
+            else:
+                ts = record.get("ts") or 0
+                if ts < last_ts:
+                    warning(f"latest/track/{region}.jsonl.gz 时间戳未递增（第 {index + 1} 行）")
+                last_ts = ts
+                if not isinstance(record.get("scores"), dict) or not record["scores"]:
+                    error(f"latest/track/{region}.jsonl.gz 第 {index + 1} 行 scores 为空")
+                    break
+
+
 def main() -> int:
     archive_count = validate_archive()
     validate_index(archive_count)
     validate_latest()
+    validate_latest_tracks()
     print(f"归档活动数: {archive_count}")
     print(f"错误: {len(ERRORS)}，警告: {len(WARNINGS)}")
     if WARNINGS:
