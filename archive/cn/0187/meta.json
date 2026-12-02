@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1795870799000,
+  "event_id": 187,
+  "event_type": "marathon",
+  "generated_at": "2026-12-02T05:49:18Z",
+  "has_eval": true,
+  "history_bytes": 600562,
+  "history_sha256": "17943375b0b2e8182ad5d3e5838743dfad5b6d0cf89004768c1613bb8afd67e0",
+  "name": "Overcome one's limits",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "cn",
+  "rows": 75830,
+  "start_at": 1795158000000
+}

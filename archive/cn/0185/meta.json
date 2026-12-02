@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1795006799000,
+  "event_id": 185,
+  "event_type": "marathon",
+  "generated_at": "2026-12-02T05:49:14Z",
+  "has_eval": true,
+  "history_bytes": 573762,
+  "history_sha256": "4ad2093eb68e7016538b7b70772c737e3ed9cbf108a99eba566a19ebcecd028c",
+  "name": "超越自我的主角",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "cn",
+  "rows": 75107,
+  "start_at": 1794294000000
+}

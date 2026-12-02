@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1794142799000,
+  "event_id": 184,
+  "event_type": "marathon",
+  "generated_at": "2026-12-02T05:49:13Z",
+  "has_eval": true,
+  "history_bytes": 631638,
+  "history_sha256": "cbe7f1fa874990b0533cc4ddf4c0fa00d22dec21e95251fbb7081209b1cc45d2",
+  "name": "Colors of Pure Sense",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "cn",
+  "rows": 75328,
+  "start_at": 1793430000000
+}

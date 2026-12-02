@@ -1,0 +1,41 @@
+{
+  "available": true,
+  "errors": {
+    "100": {
+      "abs_error": 1998666,
+      "actual": 27346548,
+      "predicted": 25347882,
+      "rel_error": 0.0730865921358703
+    },
+    "1000": {
+      "abs_error": 336866,
+      "actual": 7254535,
+      "predicted": 6917669,
+      "rel_error": 0.04643522982520589
+    },
+    "10000": {
+      "abs_error": 51776,
+      "actual": 2420580,
+      "predicted": 2368804,
+      "rel_error": 0.021389914813804957
+    },
+    "500": {
+      "abs_error": 303039,
+      "actual": 9152370,
+      "predicted": 8849331,
+      "rel_error": 0.03311044024662464
+    },
+    "5000": {
+      "abs_error": 74538,
+      "actual": 3119928,
+      "predicted": 3045390,
+      "rel_error": 0.023890935944675645
+    }
+  },
+  "event_id": 182,
+  "forecast_ts": 1792400244,
+  "max_rel_error": 0.0730865921358703,
+  "mean_rel_error": 0.03958262259323629,
+  "ranks": 5,
+  "region": "cn"
+}
