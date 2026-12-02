@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1782043199000,
+  "event_id": 170,
+  "event_type": "world_bloom",
+  "generated_at": "2026-12-02T05:48:38Z",
+  "has_eval": false,
+  "history_bytes": 883227,
+  "history_sha256": "2494bc87caaa2ac54080ff6959ad6de5b7b9d1167763c36532d32f35b02d91e0",
+  "name": "置身于泡沫的环绕",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "cn",
+  "rows": 109869,
+  "start_at": 1781006400000
+}

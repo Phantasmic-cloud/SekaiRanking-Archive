@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1788526799000,
+  "event_id": 178,
+  "event_type": "marathon",
+  "generated_at": "2026-12-02T05:48:45Z",
+  "has_eval": true,
+  "history_bytes": 453344,
+  "history_sha256": "a119bd240637fce34a9fafc81a8daa7f17f74a860b19d7d5d9efec469b8b4573",
+  "name": "Deep Dark For Light",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "cn",
+  "rows": 48024,
+  "start_at": 1788073200000
+}

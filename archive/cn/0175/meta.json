@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1786021199000,
+  "event_id": 175,
+  "event_type": "marathon",
+  "generated_at": "2026-12-02T05:48:43Z",
+  "has_eval": false,
+  "history_bytes": 481966,
+  "history_sha256": "f51c12cdae08ee3c5d6e6aebc39359f3f60f23377f52998fc55af44d47592871",
+  "name": "Competitive fire！",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "cn",
+  "rows": 56079,
+  "start_at": 1785481200000
+}

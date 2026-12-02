@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1787921999000,
+  "event_id": 177,
+  "event_type": "marathon",
+  "generated_at": "2026-12-02T05:48:45Z",
+  "has_eval": true,
+  "history_bytes": 527182,
+  "history_sha256": "a415e6880234c2dd6e57b5dbcf0fcfe249f6644b33b5dcfc5f186c348343c47b",
+  "name": "向无法解开的明天伸手",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "cn",
+  "rows": 57388,
+  "start_at": 1787382000000
+}

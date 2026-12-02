@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1784638799000,
+  "event_id": 173,
+  "event_type": "marathon",
+  "generated_at": "2026-12-02T05:48:41Z",
+  "has_eval": false,
+  "history_bytes": 433041,
+  "history_sha256": "b9f0f0d4101ebd91173ee03a9eec5e7f40fe9d28669cd5c9760c837737f1bce9",
+  "name": "Unsteady, still steady step",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "cn",
+  "rows": 55761,
+  "start_at": 1784098800000
+}

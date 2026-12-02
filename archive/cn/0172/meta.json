@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1783947599000,
+  "event_id": 172,
+  "event_type": "marathon",
+  "generated_at": "2026-12-02T05:48:41Z",
+  "has_eval": false,
+  "history_bytes": 554299,
+  "history_sha256": "9befb421797d545d9d363483b10dbe15ce8721a7ec75b7bfae6f07f5b0a13012",
+  "name": "Deeper and deeper",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "cn",
+  "rows": 66297,
+  "start_at": 1783321200000
+}
