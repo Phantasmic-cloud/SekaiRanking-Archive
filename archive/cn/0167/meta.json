@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1779364799000,
+  "event_id": 167,
+  "event_type": "world_bloom",
+  "generated_at": "2026-12-02T05:48:16Z",
+  "has_eval": false,
+  "history_bytes": 1062060,
+  "history_sha256": "8751f64aff057dcc24868a6645545ec856032cd001176eace2b997159da887c3",
+  "name": "Dear my fellows",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "cn",
+  "rows": 117310,
+  "start_at": 1778328000000
+}

@@ -1,0 +1,31 @@
+{
+  "aggregate_at": 1792414799000,
+  "event_id": 182,
+  "event_type": "marathon",
+  "generated_at": "2026-12-02T05:48:08Z",
+  "has_eval": true,
+  "history_bytes": 521444,
+  "history_sha256": "7231257d357e592706a7fc1c7237dd8aabd6530f77dcab3985d3b822cb0b2e8f",
+  "name": "與你相繫的Heart Beat",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000
+  ],
+  "region": "tw",
+  "rows": 70804,
+  "start_at": 1791702000000
+}

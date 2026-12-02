@@ -1,0 +1,31 @@
+{
+  "aggregate_at": 1791550799000,
+  "event_id": 181,
+  "event_type": "marathon",
+  "generated_at": "2026-12-02T05:48:07Z",
+  "has_eval": true,
+  "history_bytes": 503978,
+  "history_sha256": "c8d8f438978652fd3096429823e547fdcaa42d9d9eaee64f206627e7fe4f12d6",
+  "name": "Our Golden Days",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000
+  ],
+  "region": "tw",
+  "rows": 67075,
+  "start_at": 1790751600000
+}

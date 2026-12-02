@@ -1,0 +1,31 @@
+{
+  "aggregate_at": 1793278799000,
+  "event_id": 183,
+  "event_type": "marathon",
+  "generated_at": "2026-12-02T05:48:09Z",
+  "has_eval": true,
+  "history_bytes": 527500,
+  "history_sha256": "3bf76853d1fe63be34bc135c161594d19623b620df829accd35b4c49a8d3cebb",
+  "name": "交融的色彩一如昔日",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000
+  ],
+  "region": "tw",
+  "rows": 70809,
+  "start_at": 1792566000000
+}

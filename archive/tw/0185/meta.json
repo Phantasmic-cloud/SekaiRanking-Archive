@@ -1,0 +1,31 @@
+{
+  "aggregate_at": 1795006799000,
+  "event_id": 185,
+  "event_type": "marathon",
+  "generated_at": "2026-12-02T05:48:11Z",
+  "has_eval": true,
+  "history_bytes": 519407,
+  "history_sha256": "f990e512f9ed295e5740d7b0a6bba238d568cce4e22a65831019fbceede80534",
+  "name": "戰勝自我的主角",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000
+  ],
+  "region": "tw",
+  "rows": 70767,
+  "start_at": 1794294000000
+}

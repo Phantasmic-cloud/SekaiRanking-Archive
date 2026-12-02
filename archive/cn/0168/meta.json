@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1780059599000,
+  "event_id": 168,
+  "event_type": "marathon",
+  "generated_at": "2026-12-02T05:48:16Z",
+  "has_eval": false,
+  "history_bytes": 522284,
+  "history_sha256": "3f469e34c69da598cc3d501c324fe8f3aeef0210c78eafdbcf20b7edcbad8388",
+  "name": "Cheer with my Heart!",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "cn",
+  "rows": 57065,
+  "start_at": 1779519600000
+}
