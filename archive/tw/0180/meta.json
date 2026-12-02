@@ -1,0 +1,20 @@
+{
+  "aggregate_at": 1790596799000,
+  "event_id": 180,
+  "event_type": "world_bloom",
+  "generated_at": "2026-12-02T05:47:49Z",
+  "has_eval": true,
+  "history_bytes": 86222,
+  "history_sha256": "3fe0dd2ad9c58fc2adc7316ed191bce9e5a6c470510edfb327c20f2038163773",
+  "name": "Wishes in Bloom!",
+  "ranks": [
+    100,
+    500,
+    1000,
+    5000,
+    10000
+  ],
+  "region": "tw",
+  "rows": 6234,
+  "start_at": 1790337600000
+}

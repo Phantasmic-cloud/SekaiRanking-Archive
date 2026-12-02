@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1789732799000,
+  "event_id": 179,
+  "event_type": "world_bloom",
+  "generated_at": "2026-12-02T05:47:49Z",
+  "has_eval": true,
+  "history_bytes": 796849,
+  "history_sha256": "fe270d6e4b75f2656629a7be562c81c22c66e35768ec2942e00b9dfcf2546055",
+  "name": "Link the Beats!",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "tw",
+  "rows": 108205,
+  "start_at": 1788696000000
+}

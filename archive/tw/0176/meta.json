@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1787227199000,
+  "event_id": 176,
+  "event_type": "world_bloom",
+  "generated_at": "2026-12-02T05:47:46Z",
+  "has_eval": true,
+  "history_bytes": 786047,
+  "history_sha256": "ae1ae11c15e025adc4d849d6cae0a5ff1bec40b7759759dfca017e171f92627c",
+  "name": "All ways Jump! with you",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "tw",
+  "rows": 105130,
+  "start_at": 1786190400000
+}

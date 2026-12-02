@@ -1,0 +1,17 @@
+{
+  "aggregate_at": 1790596799000,
+  "event_id": 180,
+  "final_scores": {
+    "100": 206359980,
+    "1000": 24394463,
+    "10000": 2806636,
+    "500": 115546775,
+    "5000": 5680895
+  },
+  "generated_at": "2026-12-02T05:47:49Z",
+  "name": "Wishes in Bloom!",
+  "region": "tw",
+  "sampled_at": 1790596713,
+  "source": "history_csv_last_sample",
+  "start_at": 1790337600000
+}

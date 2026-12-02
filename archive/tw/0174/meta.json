@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1785329999000,
+  "event_id": 174,
+  "event_type": "marathon",
+  "generated_at": "2026-12-02T05:47:44Z",
+  "has_eval": false,
+  "history_bytes": 427062,
+  "history_sha256": "bcbc6b881466dc537c892d3e75e14f3ff459248eb79679e731c88d6cad0e5c37",
+  "name": "start rolling! stars' crossing",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "tw",
+  "rows": 57145,
+  "start_at": 1784790000000
+}
