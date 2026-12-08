@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1796734799000,
+  "event_id": 188,
+  "event_type": "marathon",
+  "generated_at": "2026-12-08T13:31:27Z",
+  "has_eval": true,
+  "history_bytes": 562476,
+  "history_sha256": "62ff0e2c338797fa30588f56a0d0c40fe71d492720ce9dd5f951b093e724f9c1",
+  "name": "仰望夜空，星影朦胧",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "cn",
+  "rows": 75828,
+  "start_at": 1796022000000
+}

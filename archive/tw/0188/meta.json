@@ -1,0 +1,31 @@
+{
+  "aggregate_at": 1796734799000,
+  "event_id": 188,
+  "event_type": "marathon",
+  "generated_at": "2026-12-08T13:31:26Z",
+  "has_eval": true,
+  "history_bytes": 482361,
+  "history_sha256": "93b5df539f17123ba17fd0ce727c6d841c4851f667a8ef1342d98ae60f2e1882",
+  "name": "仰望夜空，繁星隱沒",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000
+  ],
+  "region": "tw",
+  "rows": 70822,
+  "start_at": 1796022000000
+}
