@@ -1,0 +1,31 @@
+{
+  "aggregate_at": 1797685199000,
+  "event_id": 189,
+  "event_type": "marathon",
+  "generated_at": "2026-12-19T14:34:19Z",
+  "has_eval": true,
+  "history_bytes": 516184,
+  "history_sha256": "fb5f8a1e3438cc6522849ef479cb3bf69638171780c64094fd1b05b249629da4",
+  "name": "攜手，奔赴圓滿路線",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000
+  ],
+  "region": "tw",
+  "rows": 78575,
+  "start_at": 1796886000000
+}

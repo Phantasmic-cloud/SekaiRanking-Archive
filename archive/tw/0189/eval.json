@@ -1,0 +1,107 @@
+{
+  "available": true,
+  "errors": {
+    "10": {
+      "abs_error": 599511,
+      "actual": 40112174,
+      "predicted": 40711685,
+      "rel_error": 0.014945861573097484
+    },
+    "100": {
+      "abs_error": 723885,
+      "actual": 11520210,
+      "predicted": 10796325,
+      "rel_error": 0.06283609413370068
+    },
+    "1000": {
+      "abs_error": 81440,
+      "actual": 4143570,
+      "predicted": 4062130,
+      "rel_error": 0.019654549096552006
+    },
+    "10000": {
+      "abs_error": 12124,
+      "actual": 1342849,
+      "predicted": 1354973,
+      "rel_error": 0.009028565385981596
+    },
+    "20": {
+      "abs_error": 110518,
+      "actual": 26726767,
+      "predicted": 26837285,
+      "rel_error": 0.004135105454393342
+    },
+    "200": {
+      "abs_error": 22214,
+      "actual": 6662590,
+      "predicted": 6640376,
+      "rel_error": 0.003334138825892033
+    },
+    "2000": {
+      "abs_error": 15542,
+      "actual": 3002326,
+      "predicted": 3017868,
+      "rel_error": 0.00517665303501352
+    },
+    "30": {
+      "abs_error": 1247603,
+      "actual": 22321000,
+      "predicted": 21073397,
+      "rel_error": 0.05589368755880113
+    },
+    "300": {
+      "abs_error": 76390,
+      "actual": 5828965,
+      "predicted": 5752575,
+      "rel_error": 0.013105242525902968
+    },
+    "3000": {
+      "abs_error": 31717,
+      "actual": 2597535,
+      "predicted": 2629252,
+      "rel_error": 0.012210422573709304
+    },
+    "40": {
+      "abs_error": 134421,
+      "actual": 17127827,
+      "predicted": 16993406,
+      "rel_error": 0.007848105892241905
+    },
+    "400": {
+      "abs_error": 81986,
+      "actual": 5493948,
+      "predicted": 5411962,
+      "rel_error": 0.014922966143836819
+    },
+    "4000": {
+      "abs_error": 9387,
+      "actual": 2373392,
+      "predicted": 2382779,
+      "rel_error": 0.003955098862724741
+    },
+    "50": {
+      "abs_error": 242924,
+      "actual": 16135790,
+      "predicted": 15892866,
+      "rel_error": 0.015054980264368835
+    },
+    "500": {
+      "abs_error": 120120,
+      "actual": 5319830,
+      "predicted": 5199710,
+      "rel_error": 0.022579668899194147
+    },
+    "5000": {
+      "abs_error": 17285,
+      "actual": 2220840,
+      "predicted": 2238125,
+      "rel_error": 0.007783091082653411
+    }
+  },
+  "event_id": 189,
+  "forecast_ts": 1797670792,
+  "max_rel_error": 0.06283609413370068,
+  "mean_rel_error": 0.017029014456753994,
+  "ranks": 16,
+  "region": "tw"
+}
