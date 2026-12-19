@@ -1441,6 +1441,36 @@
       "start_at": 1796018400000
     },
     {
+      "aggregate_at": 1797681599000,
+      "event_id": 229,
+      "has_eval": true,
+      "name": "Grotesque in the Mirror",
+      "path": "archive/jp/0229/",
+      "ranks": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        100,
+        200,
+        300,
+        400,
+        500,
+        1000,
+        2000,
+        3000,
+        4000,
+        5000,
+        10000,
+        30000,
+        50000
+      ],
+      "region": "jp",
+      "rows": 75638,
+      "start_at": 1796968800000
+    },
+    {
       "aggregate_at": 1778158799000,
       "event_id": 165,
       "has_eval": false,
@@ -2074,5 +2104,5 @@
       "start_at": 1796022000000
     }
   ],
-  "updated_at": "2026-12-09T17:59:01Z"
+  "updated_at": "2026-12-19T14:32:11Z"
 }

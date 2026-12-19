@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1797681599000,
+  "event_id": 229,
+  "event_type": "marathon",
+  "generated_at": "2026-12-19T14:32:11Z",
+  "has_eval": true,
+  "history_bytes": 559853,
+  "history_sha256": "a97e615a391c7f362f793e7a10c1a327713268bc7cbf91e7c6f26b05e9a65832",
+  "name": "Grotesque in the Mirror",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "jp",
+  "rows": 75638,
+  "start_at": 1796968800000
+}
