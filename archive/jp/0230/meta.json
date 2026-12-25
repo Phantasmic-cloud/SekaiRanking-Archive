@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1798199999000,
+  "event_id": 230,
+  "event_type": "marathon",
+  "generated_at": "2026-12-25T12:16:28Z",
+  "has_eval": true,
+  "history_bytes": 611422,
+  "history_sha256": "cbac9b28b784c046f8d6eab5518df30db1026b74423844f18e9af20f7d66f033",
+  "name": "25時、ナイトコードで。 Memories",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "jp",
+  "rows": 87136,
+  "start_at": 1797832800000
+}
