@@ -1,0 +1,31 @@
+{
+  "aggregate_at": 1798549199000,
+  "event_id": 190,
+  "event_type": "marathon",
+  "generated_at": "2026-12-29T17:31:56Z",
+  "has_eval": true,
+  "history_bytes": 1031213,
+  "history_sha256": "690df840b023b89d688015985e5215a18cee6f80e1a36d70eafa56182597a8f8",
+  "name": "這則故事乘載著希望",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000
+  ],
+  "region": "tw",
+  "rows": 164955,
+  "start_at": 1797836400000
+}

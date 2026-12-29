@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1798549199000,
+  "event_id": 190,
+  "event_type": "marathon",
+  "generated_at": "2026-12-29T17:31:57Z",
+  "has_eval": true,
+  "history_bytes": 1093282,
+  "history_sha256": "4234ef03f080cd33da9e33b0b8da39c2a08c509c8a0f7756d9abecdb916cad2b",
+  "name": "这则故事承载着希望",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "cn",
+  "rows": 170328,
+  "start_at": 1797836400000
+}
