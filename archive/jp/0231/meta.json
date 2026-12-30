@@ -1,0 +1,33 @@
+{
+  "aggregate_at": 1798631999000,
+  "event_id": 231,
+  "event_type": "marathon",
+  "generated_at": "2026-12-30T13:55:47Z",
+  "has_eval": true,
+  "history_bytes": 605378,
+  "history_sha256": "53fb2b276107e0eb585b02c72081e9d4a4b2dc9730de3dbe5ad271c0f606e850",
+  "name": "バーチャル・シンガー Memories",
+  "ranks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000,
+    30000,
+    50000
+  ],
+  "region": "jp",
+  "rows": 87268,
+  "start_at": 1798264800000
+}
